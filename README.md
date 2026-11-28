@@ -29,6 +29,10 @@ IPv4 addresses, AWS IDs (`i-`, `vol-`, `sg-`, `subnet-`, ...), ARNs, hostnames, 
 - Tested on sample files in `samples/` and the unit tests in `test.js`. It has not been tested on many real-world runbooks yet. Bug reports with redacted examples are welcome.
 - Do not paste secrets into any runbook you check. The web app runs locally in your browser, but you should still review what you paste.
 
+## Also in this repo: Pipeline Guard
+
+`pipeline-guard/` checks GitHub Actions workflows for security mistakes and wasteful CI settings. See `pipeline-guard/README.md`.
+
 ## Develop
 
     npm test
