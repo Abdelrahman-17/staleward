@@ -20,7 +20,8 @@ code{background:#0f1115;border-radius:6px;padding:1px 6px}.note{border:1px solid
 <div class="grid"><div><label for="rb">Runbook (Markdown or text)</label><textarea id="rb" spellcheck="false"></textarea></div>
 <div><label for="inv">Inventory (any of: <code>terraform show -json</code>, state JSON, <code>kubectl get all -A</code>, <code>kubectl get -A -o name</code>, or a plain list of names/IPs)</label><textarea id="inv" spellcheck="false"></textarea></div></div>
 <div class="row"><button class="pri" id="run">Check runbook</button><button id="sample">Load sample</button><button id="clear">Clear</button><span class="mut" id="fmt"></span></div>
-<div id="out"></div></div>
+<div id="out"></div>
+<p class="mut" style="margin-top:28px">Was this useful? <a href="https://github.com/Abdelrahman-17/staleward/issues/new?template=feedback.md" style="color:#8b7cff">Tell us on GitHub</a> (no account needed to read, a free GitHub account to post). Privacy: the check runs in your browser and your runbook is never sent anywhere. The hosted page counts, anonymously and per day, page views and Check clicks. No cookies, no IP address, no runbook content stored. The host (Cloudflare) keeps its own standard request logs.</p></div>
 <script>// Staleward core: find runbook references that point at things your inventory no longer has.
 (function (root) {
   const IP = /\b(?:\d{1,3}\.){3}\d{1,3}\b/g;
@@ -182,7 +183,7 @@ const SAMPLE_INV="# kubectl get all -A -o name  (plus a few hosts / ips)\nnamesp
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 $('sample').onclick=()=>{$('rb').value=SAMPLE_RB;$('inv').value=SAMPLE_INV;run()};
 $('clear').onclick=()=>{$('rb').value='';$('inv').value='';$('out').innerHTML='';$('fmt').textContent=''};
-$('run').onclick=run;
+$('run').onclick=()=>{run();try{if(location.protocol.startsWith('http'))navigator.sendBeacon('/c')}catch(e){}};
 function run(){
  const rb=$('rb').value,inv=$('inv').value;
  if(!rb.trim()||!inv.trim()){$('out').innerHTML='<p class="mut">Paste a runbook and an inventory first.</p>';return}

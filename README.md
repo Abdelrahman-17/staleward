@@ -34,3 +34,8 @@ IPv4 addresses, AWS IDs (`i-`, `vol-`, `sg-`, `subnet-`, ...), ARNs, hostnames, 
     npm test
 
 MIT licensed. See `LICENSE`.
+
+## Feedback
+
+Open an issue with the "Feedback" template. Redact hostnames and IPs and never paste secrets.
+The hosted page counts page views and Check clicks per day, anonymously. No cookies, no IP addresses, no runbook content.
