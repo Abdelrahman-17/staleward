@@ -1,0 +1,16 @@
+# kubectl get all -A -o name  (plus a few hosts / ips)
+namespace/payments
+namespace/default
+deployment.apps/orders-api
+deployment.apps/orders-worker-v2
+deployment.apps/redis-cache
+service/orders-api
+service/orders-worker-v2
+10.0.4.22
+orders-replica-1.prod.internal
+aws_route53_record.orders_db
+i-0f9e8d7c6b5a43210
+
+orders-aurora
+orders-backups-2024
+orders-cache

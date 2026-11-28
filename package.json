@@ -1,0 +1,10 @@
+{
+  "name": "staleward",
+  "version": "0.2.0",
+  "description": "Find runbook steps that point at servers, hosts, IDs and resources that no longer exist. No credentials needed.",
+  "bin": { "staleward": "staleward.js" },
+  "main": "core.js",
+  "scripts": { "test": "node test.js" },
+  "license": "MIT",
+  "keywords": ["runbook", "sre", "devops", "drift", "terraform", "kubectl"]
+}

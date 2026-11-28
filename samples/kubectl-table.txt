@@ -1,0 +1,5 @@
+NAMESPACE   NAME                                READY   STATUS    RESTARTS   AGE
+payments    pod/orders-api-7d9f8c-2x4kp         1/1     Running   0          3d
+payments    service/orders-api                  ClusterIP 10.96.1.5 <none>     80/TCP  3d
+payments    deployment.apps/orders-api          2/2     2         2          3d
+payments    deployment.apps/redis-cache         1/1     1         1          3d

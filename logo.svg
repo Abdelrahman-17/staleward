@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Staleward">
+  <rect width="128" height="128" rx="28" fill="#14161A"/>
+  <path d="M24 98h26V74h26V50" fill="none" stroke="#8B7CFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 50h28" fill="none" stroke="#8B7CFF" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 14" opacity=".75"/>
+  <circle cx="104" cy="34" r="7" fill="#FFB020"/>
+</svg>

@@ -1,0 +1,5 @@
+{"version":4,"resources":[
+ {"mode":"managed","type":"aws_instance","name":"bastion","instances":[{"attributes":{"id":"i-0f9e8d7c6b5a43210","private_ip":"10.0.4.22","tags":{"Name":"bastion-prod"}}}]},
+ {"mode":"managed","type":"aws_db_instance","name":"orders_primary","instances":[{"attributes":{"id":"orders-primary","address":"orders-primary.cx1.eu-west-1.rds.amazonaws.com","identifier":"orders-primary"}}]},
+ {"mode":"managed","type":"aws_route53_record","name":"orders_db","instances":[{"attributes":{"name":"orders-db.prod.internal","fqdn":"orders-db.prod.internal"}}]}
+]}

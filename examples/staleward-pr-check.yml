@@ -1,0 +1,16 @@
+# Example: fail a pull request when a runbook mentions things your inventory no longer has.
+# Generate inventory.txt in an earlier step (for example: kubectl get all -A -o name > inventory.txt,
+# or terraform show -json > inventory.json). No cloud credentials are given to Staleward itself.
+name: runbook-drift
+on:
+  pull_request:
+    paths: ['runbooks/**', 'infra/**']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Check runbooks against inventory
+        run: node staleward.js runbooks --inventory inventory.txt --fail-on-missing
